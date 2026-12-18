@@ -198,6 +198,7 @@ export const strengths = {
 
 // Each testimonial: quote, name, and optionally age and/or program (shown as "Age 23 · Program").
 export const testimonials = {
+  label: 'Client voices',
   headline: 'SUCCESS STORIES.',
   items: [
     {
