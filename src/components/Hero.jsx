@@ -42,13 +42,13 @@ export default function Hero() {
           <Reveal className="flex flex-wrap gap-4">
             <a
               href={hero.primaryCta.href}
-              className="bg-accent text-white px-10 py-5 rounded-sm font-bold uppercase tracking-widest text-sm hover:brightness-110 transition-all shadow-[0_0_20px_rgba(255,61,0,0.3)]"
+              className="bg-accent text-white px-10 py-5 rounded-full font-bold uppercase tracking-widest text-sm hover:brightness-110 hover:scale-105 transition-all duration-300 shadow-[0_0_20px_rgba(255,61,0,0.3)]"
             >
               {hero.primaryCta.label}
             </a>
             <a
               href={hero.secondaryCta.href}
-              className="border border-white/20 hover:border-accent px-10 py-5 rounded-sm font-bold uppercase tracking-widest text-sm transition-all"
+              className="border border-white/20 hover:border-accent hover:text-accent px-10 py-5 rounded-full font-bold uppercase tracking-widest text-sm transition-all duration-300"
             >
               {hero.secondaryCta.label}
             </a>
