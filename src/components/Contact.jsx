@@ -7,7 +7,7 @@ export default function Contact() {
   return (
     <section id="contact" className="pt-32 pb-16 px-8 md:px-20 text-center scroll-mt-20">
       <Reveal className="max-w-4xl mx-auto">
-        <h2 className="font-heading text-8xl md:text-[12vw] leading-[0.8] mb-8">
+        <h2 className="font-heading text-6xl/[0.9] min-[360px]:text-7xl/[0.9] min-[400px]:text-8xl/[0.9] md:text-[11vw]/[0.9] xl:text-[10rem]/[0.9] mb-8">
           {contact.headline[0]}
           <br />
           {contact.headline[1]}
