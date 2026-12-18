@@ -1,4 +1,3 @@
-import { Quotes } from '@phosphor-icons/react'
 import { testimonials } from '../content.js'
 import Reveal from './Reveal.jsx'
 
@@ -11,16 +10,26 @@ export default function Testimonials() {
 
       <Reveal className="grid md:grid-cols-3 gap-8">
         {testimonials.items.map((item, i) => (
-          <div key={i} className="bg-charcoal p-10 rounded-2xl relative border border-white/5 flex flex-col">
-            <Quotes className="text-6xl text-accent mb-6 block opacity-50" />
-            <p className="text-lg leading-relaxed mb-8 italic flex-1">"{item.quote}"</p>
-            <div>
+          <figure
+            key={i}
+            className="bg-charcoal p-10 rounded-2xl relative border border-white/5 hover:border-accent/40 transition-colors flex flex-col"
+          >
+            <span
+              aria-hidden="true"
+              className="font-heading text-accent text-8xl leading-none h-14 mb-4 select-none"
+            >
+              &ldquo;
+            </span>
+            <blockquote className="text-lg md:text-xl leading-relaxed text-white/90 mb-10 flex-1">
+              {item.quote}
+            </blockquote>
+            <figcaption>
               <p className="font-bold">{item.name}</p>
               <p className="text-xs text-soft-gray uppercase tracking-widest">
                 {[item.age && `Age ${item.age}`, item.program].filter(Boolean).join(' · ')}
               </p>
-            </div>
-          </div>
+            </figcaption>
+          </figure>
         ))}
       </Reveal>
     </section>
