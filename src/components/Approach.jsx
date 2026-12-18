@@ -15,11 +15,15 @@ export default function Approach() {
       </Reveal>
 
       <div className="grid md:grid-cols-4 gap-4 relative">
-        <div className="hidden md:block absolute top-12 left-0 w-full h-[1px] bg-white/10 z-0" />
+        <div className="hidden md:block absolute top-12 left-0 w-full h-px bg-white/15 z-0" />
 
         {approach.steps.map((step, i) => (
           <Reveal key={step.number} className="relative z-10" delay={i * 100}>
-            <div className="font-heading text-7xl md:text-8xl outline-text mb-4">{step.number}</div>
+            <div className="mb-4">
+              <span className="inline-block bg-ink pr-4 font-heading text-7xl md:text-8xl leading-none outline-text">
+                {step.number}
+              </span>
+            </div>
             <h4 className="font-bold text-xl mb-4 text-accent uppercase">{step.title}</h4>
             <p className="text-soft-gray text-sm leading-relaxed">{step.description}</p>
           </Reveal>
