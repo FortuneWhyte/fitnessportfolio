@@ -55,7 +55,7 @@ export default function Hero() {
           </Reveal>
         </div>
 
-        <div className="absolute top-0 right-0 w-full lg:w-[55%] h-full opacity-40 lg:opacity-100 pointer-events-none overflow-hidden">
+        <div className="absolute top-0 right-0 z-0 w-full lg:w-[55%] h-full opacity-40 lg:opacity-100 pointer-events-none overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-l from-transparent via-transparent to-ink z-10" />
           <div className="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-transparent z-10" />
           {hero.video ? (
@@ -85,7 +85,7 @@ export default function Hero() {
         </div>
       </div>
 
-      <Reveal className="mt-auto pb-12 grid grid-cols-2 lg:grid-cols-4 gap-4">
+      <Reveal className="relative z-10 mt-auto pb-12 grid grid-cols-2 lg:grid-cols-4 gap-4">
         {stats.map((stat) => (
           <div key={stat.label} className="bg-charcoal border-l-2 border-accent p-6">
             <p className="font-heading text-3xl mb-1">
