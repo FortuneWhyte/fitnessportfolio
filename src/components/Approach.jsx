@@ -18,9 +18,9 @@ export default function Approach() {
         <div className="hidden md:block absolute top-12 left-0 w-full h-px bg-white/15 z-0" />
 
         {approach.steps.map((step, i) => (
-          <Reveal key={step.number} className="relative z-10" delay={i * 100}>
+          <Reveal key={step.number} className="relative z-10 group" delay={i * 100}>
             <div className="mb-4">
-              <span className="inline-block bg-ink pr-4 font-heading text-7xl md:text-8xl leading-none outline-text">
+              <span className="inline-block bg-ink pr-4 font-heading text-7xl md:text-8xl leading-none outline-text transition-[-webkit-text-stroke-color] duration-300 group-hover:[-webkit-text-stroke-color:theme(colors.accent)]">
                 {step.number}
               </span>
             </div>
